@@ -45,11 +45,23 @@
 # FROM: https://raw.githubusercontent.com/sudorook/gitignore/tweak/Global/Backup.gitignore
 #
 
+# Generic backup files
 *.bak
+*.back
+*.backup
+
+# Norton Ghost backup files
 *.gho
+
+# Generic original files
 *.ori
 *.orig
+*.original
+
+# Generic temporary files
 *.tmp
+*.temp
+*.temporary
 
 #
 # FROM: https://raw.githubusercontent.com/sudorook/gitignore/tweak/Global/Diff.gitignore
@@ -147,10 +159,10 @@ __MACOSX/
 .LSOverride
 Icon[]
 
-# Thumbnails
+# Resource forks
 ._*
 
-# Files that might appear in the root of a volume
+# Files and directories that might appear in the root of a volume
 .DocumentRevisions-V100
 .fseventsd
 .Spotlight-V100
@@ -158,6 +170,15 @@ Icon[]
 .Trashes
 .VolumeIcon.icns
 .com.apple.timemachine.donotpresent
+.com.apple.timemachine.supported
+.PKInstallSandboxManager
+.PKInstallSandboxManager-SystemSoftware
+.hotfiles.btree
+.vol
+.file
+.disk_label*
+lost+found
+.HFS+ Private Directory Data[]
 
 # Directories potentially created on remote AFP share
 .AppleDB
@@ -165,6 +186,28 @@ Icon[]
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# Mac OS 6 to 9
+Desktop DB
+Desktop DF
+TheFindByContentFolder
+TheVolumeSettingsFolder
+.FBCIndex
+.FBCSemaphoreFile
+.FBCLockFolder
+
+# Quota system
+.quota.group
+.quota.user
+.quota.ops.group
+.quota.ops.user
+
+# TimeMachine
+Backups.backupdb
+.MobileBackups
+.MobileBackups.trash
+MobileBackups.trash
+tmbootpicker.efi
 
 #
 # FROM: https://raw.githubusercontent.com/sudorook/gitignore/tweak/Global/Patch.gitignore
@@ -179,6 +222,10 @@ Temporary Items
 
 # Syncthing caches
 .stversions
+
+# Temporary files created during synchronization
+.syncthing.*.tmp
+~syncthing~*.tmp
 
 #
 # FROM: https://raw.githubusercontent.com/sudorook/gitignore/tweak/Global/Vim.gitignore
@@ -432,6 +479,7 @@ acs-*.bib
 # minted
 _minted*
 *.data.minted
+*.errlog.minted
 *.pyg
 
 # morewrites
@@ -484,6 +532,9 @@ pythontex-files-*/
 
 # thmtools
 *.loe
+
+# thumbs
+*.tmb
 
 # TikZ & PGF
 *.dpth
@@ -550,7 +601,7 @@ TSWLatexianTemp*
 *.tps
 
 # auto folder when using emacs and auctex
-./auto/*
+auto/*
 *.el
 
 # expex forward references with \gathertags
